@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Keren Saya</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+<body class="bg-slate-900 text-slate-100 min-h-screen flex flex-col justify-between">
+
+  <nav class="flex items-center justify-between px-8 py-6 max-w-7xl mx-auto w-full">
+    <div class="text-2xl font-extrabold tracking-wider text-indigo-400">
+      PORTFOLIO<span class="text-white">.</span>
+    </div>
+    <ul class="hidden md:flex space-x-8 text-slate-300 font-medium">
+      <li><a href="#home" class="hover:text-indigo-400 transition">Beranda</a></li>
+      <li><a href="#fitur" class="hover:text-indigo-400 transition">Fitur</a></li>
+      <li><a href="#kontak" class="hover:text-indigo-400 transition">Kontak</a></li>
+    </ul>
+    <button onclick="sapaUser()" class="bg-indigo-600 hover:bg-indigo-500 text-white font-semibold px-5 py-2.5 rounded-full transition shadow-lg shadow-indigo-500/30">
+      Sapa Saya
+    </button>
+  </nav>
+
+  <main id="home" class="max-w-7xl mx-auto px-8 py-20 text-center flex flex-col items-center justify-center">
+    <span class="bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 text-sm font-semibold px-4 py-1.5 rounded-full mb-6">
+      🚀 Selamat Datang di Website ngawi selatan
+    </span>
+    <h1 class="text-4xl md:text-6xl font-extrabold text-white tracking-tight leading-tight max-w-3xl mb-6">
+      Membangun Masa Depan Digital yang <span class="text-indigo-400">Luar Biasa</span>
+    </h1>
+    <p class="text-slate-400 text-lg md:text-xl max-w-2xl mb-10">
+      Desain bersih, cepat, dan responsif. Dibuat dengan teknologi nguawi untuk memberikan pengalaman pengguna terbaik.
+    </p>
+    <div class="flex flex-col sm:flex-row gap-4">
+      <a href="#fitur" class="bg-indigo-600 hover:bg-indigo-500 text-white font-semibold px-8 py-3.5 rounded-xl transition shadow-lg shadow-indigo-500/25">
+        Jelajahi Fitur
+      </a>
+      <a href="#kontak" class="border border-slate-700 hover:border-slate-500 text-slate-300 font-semibold px-8 py-3.5 rounded-xl transition">
+        Hubungi Kami
+      </a>
+    </div>
+  </main>
+
+  <section id="fitur" class="max-w-7xl mx-auto px-8 py-16 w-full">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      
+      <div class="bg-slate-800/50 border border-slate-700/50 p-8 rounded-2xl hover:border-indigo-500/50 transition">
+        <div class="w-12 h-12 bg-indigo-500/10 text-indigo-400 rounded-xl flex items-center justify-center text-2xl mb-6">
+          ⚡
+        </div>
+        <h3 class="text-xl font-bold text-white mb-3">Sangat Cepat</h3>
+        <p class="text-slate-400">Dioptimalkan untuk kecepatan pemuatan halaman yang maksimal di semua perangkat.</p>
+      </div>
+
+      <div class="bg-slate-800/50 border border-slate-700/50 p-8 rounded-2xl hover:border-indigo-500/50 transition">
+        <div class="w-12 h-12 bg-indigo-500/10 text-indigo-400 rounded-xl flex items-center justify-center text-2xl mb-6">
+          📱
+        </div>
+        <h3 class="text-xl font-bold text-white mb-3">Responsif</h3>
+        <p class="text-slate-400">Tampilan menyesuaikan secara sempurna di layar HP, tablet, maupun komputer.</p>
+      </div>
+
+      <div class="bg-slate-800/50 border border-slate-700/50 p-8 rounded-2xl hover:border-indigo-500/50 transition">
+        <div class="w-12 h-12 bg-indigo-500/10 text-indigo-400 rounded-xl flex items-center justify-center text-2xl mb-6">
+          🎨
+        </div>
+        <h3 class="text-xl font-bold text-white mb-3">Desain Modern</h3>
+        <p class="text-slate-400">Gaya visual *Dark Mode* yang elegan dan nyaman dipandang mata.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <footer id="kontak" class="border-t border-slate-800 py-8 text-center text-slate-500 text-sm">
+    <p>&copy; 2026 Website Keren. Dibuat dengan 💻 dan Tailwind CSS.</p>
+  </footer>
+
+  <script>
+    function sapaUser() {
+      alert("Halo! Terima kasih sudah berkunjung ke website ini. 👋");
+    }
+  </script>
+</body>
+</html>
